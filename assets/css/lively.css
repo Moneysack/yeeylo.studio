@@ -1,4 +1,8 @@
 /* Shared playful brand layer for the landing page, live demos and legal pages. */
+.lab-nav-link { color: #e0ceff!important; background: #9b87f51a; border: 1px solid #b59af544; border-radius: 999px; padding: 5px 11px; margin-block: -6px; box-shadow: 0 0 18px #9b87f51a; animation: lab-nav-glow 4s ease-in-out infinite; white-space: nowrap; }
+.lively-site .footer-links { flex-wrap: wrap; }
+@keyframes lab-nav-glow { 50% { box-shadow: 0 0 22px #9b87f533; border-color: #b59af575; } }
+@media(min-width:761px) and (max-width:1100px) { .lively-home .nav-links { gap: 15px; } .lively-home .nav { gap: 18px; } }
 .lively-site {
   position: relative;
   isolation: isolate;
