@@ -1,3 +1,5 @@
+// Load the official Cal.com inline embed when the booking section approaches the viewport.
+function loadBookingCalendar() {
 // Official Cal.com embed loader. Instructions: https://cal.com/help/embedding/embed-instructions
 (function (C, A, L) {
   const p = function (api, args) { api.q.push(args); };
@@ -37,8 +39,24 @@ Cal.ns.ideas('inline', {
 });
 Cal.ns.ideas('ui', {
   theme: 'dark',
-  cssVarsPerTheme: { dark: { 'cal-brand': '#F4FF45' } },
+  cssVarsPerTheme: { dark: { 'cal-brand': '#C2B1DF', 'cal-brand-emphasis': '#D4C7E9', 'cal-brand-text': '#211A2C' } },
   hideEventTypeDetails: true,
   showTimezoneWhenEventDetailsHidden: true,
   layout: 'month_view'
 });
+
+}
+const bookingCalendar = document.querySelector("#cal-inline-15min");
+if (bookingCalendar) {
+  if ("IntersectionObserver" in window) {
+    const bookingObserver = new IntersectionObserver((entries) => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        bookingObserver.disconnect();
+        loadBookingCalendar();
+      }
+    }, { rootMargin: "600px 0px" });
+    bookingObserver.observe(bookingCalendar);
+  } else {
+    loadBookingCalendar();
+  }
+}

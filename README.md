@@ -18,7 +18,7 @@ Statische One-Page-Website mit drei unabhängigen, interaktiven Vanilla-JavaScri
 
 ## Vor dem öffentlichen Launch
 
-- Unter `#termin` ist der offizielle Cal.com-Inline-Kalender für `jonas-yeeylo-studio/15min` eingebunden, mit direktem 15-Minuten-Link als Fallback und separatem 30-Minuten-Projektgespräch. Der Kalender wird automatisch geladen; Layout und Farbe werden über `assets/js/cal.js` konfiguriert.
+- Unter `#termin` ist der offizielle Cal.com-Inline-Kalender für `jonas-yeeylo-studio/15min` eingebunden, mit direktem 15-Minuten-Link als Fallback. Alle Termin-CTAs heißen „Termin vereinbaren“. Der Kalender wird beim Annähern an die Termin-Sektion geladen; Layout und Farbe werden über `assets/js/cal.js` konfiguriert.
 - Impressum: Die vom Betreiber gelieferten UG- und Adressangaben wurden übernommen. Handelsregisterstatus und HRB-Nummer müssen bestätigt, eine vergebene USt-ID ergänzt werden. Die Texte sind keine verbindlich geprüfte Rechtsberatung.
 - Kontaktadresse auf allen Seiten: `jonas@yeeylo-studio.website`.
 - Datenschutz: tatsächlichen Hosting-Anbieter, Empfänger, Speicherfristen, Auftragsverarbeitung und eventuelle Drittlandverarbeitung vor Veröffentlichung ergänzen. Die Datenschutzhinweise beschreiben die Cal.com-Einbindung; konkrete Konto-Konfiguration, Empfänger und Auftragsverarbeitung prüfen. Spätere CRM-Anbindungen entsprechend dokumentieren. Kein eigenes Tracking.
@@ -33,7 +33,7 @@ Der ursprüngliche Ordner `index.html` wurde verlustfrei nach `_source-assets/` 
 
 ## Gestaltung und Referenzen
 
-Farben: #0D0A1A, #F4FF45, #9B87F5. Systemschrift Arial/Helvetica als lokal verfügbare Annäherung an die nicht identifizierte Referenzschrift. Glass-Karten, dezentes Raster, Clay-Elemente und vorhandenes Roboterbild. Keine erfundenen Testimonials oder Conversion-Statistiken.
+Dunkle Grundfarbe #0D0A1A mit zurückhaltenden Lavendel-Flächen. Neongelb #F4FF45 kennzeichnet Termin-CTAs und kleine Statuspunkte. Die Leistungen stehen in einem asymmetrischen Bento-Grid mit HTML-UI-Vorschauen. Systemschrift Arial/Helvetica, kompakte Haarlinien und ein einzelner Buchungsbereich. Das Roboterbild wird als 13,7-KB-WebP mit dem unveränderten PNG als Fallback ausgeliefert. Die gemeinsamen Anpassungen für Startseite, Demos und Rechtstext-Seiten stehen in `assets/css/studio.css`.
 
 Mobbin wurde aktiv für Preisvergleich und Quiz-Interaktionen verwendet:
 - [ClickUp Pricing](https://mobbin.com/sites/sections/b8b330d7-8dac-4d2c-ac3d-d5412910d809): vergleichbare Leistungsspalten.
