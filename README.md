@@ -1,6 +1,6 @@
 # yeeylo.studio
 
-Statische One-Page-Website mit drei unabhängigen, interaktiven Vanilla-JavaScript-Demos. Tailwind wird lokal kompiliert. Keine Laufzeit-CDNs, externen Fonts oder Backend-Abhängigkeiten.
+Statische One-Page-Website mit drei unabhängigen, interaktiven Vanilla-JavaScript-Demos. Tailwind wird lokal kompiliert. Keine externen Fonts oder eigenen Backend-Abhängigkeiten. Die Terminbuchung lädt das offizielle Cal.com-Embed.
 
 ## Lokal ansehen
 
@@ -18,10 +18,10 @@ Statische One-Page-Website mit drei unabhängigen, interaktiven Vanilla-JavaScri
 
 ## Vor dem öffentlichen Launch
 
-- Der Kalender ist wie angefragt ein Platzhalter unter `#termin`. Die Anfrage-Schaltfläche erklärt den Status und bietet E-Mail/Telefon an. Die konkrete Calendly-URL muss noch eingebaut werden, sobald sie vorliegt.
+- Unter `#termin` ist der offizielle Cal.com-Inline-Kalender für `jonas-yeeylo-studio/15min` eingebunden, mit direktem 15-Minuten-Link als Fallback und separatem 30-Minuten-Projektgespräch. Der Kalender wird automatisch geladen; Layout und Farbe werden über `assets/js/cal.js` konfiguriert.
 - Impressum: Die vom Betreiber gelieferten UG- und Adressangaben wurden übernommen. Handelsregisterstatus und HRB-Nummer müssen bestätigt, eine vergebene USt-ID ergänzt werden. Die Texte sind keine verbindlich geprüfte Rechtsberatung.
-- Der Betreiber meldet die E-Mail-Adresse als derzeit nicht erreichbar. Erreichbarkeit von `jonas@yeeylo.de` bestätigen; Telefonnummer ist eingebaut.
-- Datenschutz: tatsächlichen Hosting-Anbieter, Empfänger, Speicherfristen, Auftragsverarbeitung und eventuelle Drittlandverarbeitung vor Veröffentlichung ergänzen. Spätere CRM-/Kalender-Anbindungen entsprechend dokumentieren. Aktuell kein Tracking oder externes Embed.
+- Kontaktadresse auf allen Seiten: `jonas@yeeylo-studio.website`.
+- Datenschutz: tatsächlichen Hosting-Anbieter, Empfänger, Speicherfristen, Auftragsverarbeitung und eventuelle Drittlandverarbeitung vor Veröffentlichung ergänzen. Die Datenschutzhinweise beschreiben die Cal.com-Einbindung; konkrete Konto-Konfiguration, Empfänger und Auftragsverarbeitung prüfen. Spätere CRM-Anbindungen entsprechend dokumentieren. Kein eigenes Tracking.
 - Die Preisangaben entsprechen dem Briefing. Umsatzsteuer-Ausweisung und finalen Leistungsumfang anhand des tatsächlichen Angebots ergänzen.
 - Die 24–72h gelten ab abgestimmtem Briefing, vollständigen Inhalten und Anzahlung, nicht als uneingeschränkte Zusage für jede Individualentwicklung.
 
