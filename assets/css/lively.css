@@ -1,0 +1,119 @@
+/* Playful brand layer for the landing page. Product flows keep their shared styles. */
+.lively-home {
+  position: relative;
+  isolation: isolate;
+  overflow-x: clip;
+  background:
+    radial-gradient(ellipse at 92% 8%, #54359a32, transparent 32%),
+    radial-gradient(ellipse at 0% 40%, #47237b20, transparent 28%),
+    var(--bg);
+}
+.lively-home::before {
+  display: block;
+  content: '';
+  position: absolute;
+  inset: 84px 0 auto;
+  height: 900px;
+  z-index: -1;
+  background-image: linear-gradient(#a99ad30c 1px, transparent 1px), linear-gradient(90deg, #a99ad30c 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse at 67% 31%, #000 15%, transparent 76%);
+  pointer-events: none;
+}
+.lively-home .site-header { background: #0d0a1a99; }
+.lively-home .hero { grid-template-columns: 1.08fr 1fr; gap: 42px; padding-block: 74px 64px; }
+.lively-home .hero h1 { font-weight: 700; }
+.lively-home .hero h1 .soft-text { color: var(--yellow); text-shadow: 0 0 45px #f4ff450d; }
+.lively-home .btn-primary { border-radius: 999px; box-shadow: 0 0 22px #f4ff452b, 0 5px 20px #0002; }
+.lively-home .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 34px #f4ff4542, 0 9px 24px #0003; }
+.lively-home .hero-actions .quiet-link { padding: 11px 18px; border: 1px solid #b6a2e736; border-radius: 999px; background: #a38be60b; backdrop-filter: blur(12px); }
+.lively-home .hero-actions { gap: 15px; }
+.lively-home .hero-note .status-dot { box-shadow: 0 0 10px #f4ff4560; }
+.lively-home .hero-product { min-height: 530px; padding: 0; isolation: isolate; }
+.lively-home .hero-product::before { content: ''; position: absolute; inset: 35px -10px 0 -45px; border-radius: 50%; background: radial-gradient(ellipse, #9b87f534, #7d52d20c 52%, transparent 72%); filter: blur(15px); pointer-events: none; }
+.lively-home .product-window { position: absolute; top: 26px; right: 12px; width: 300px; transform: perspective(1200px) rotateY(-12deg) rotateZ(9deg); border: 1px solid #b19be94a; background: #1c162b; box-shadow: 0 20px 60px #0006, 0 0 35px #9b87f512; }
+.lively-home .dashboard { padding: 18px; }
+.lively-home .dashboard-greeting { gap: 8px; margin-bottom: 15px; }
+.lively-home .dashboard-greeting .tiny { font-size: .6rem; }
+.lively-home .dashboard-greeting strong { font-size: .72rem; }
+.lively-home .dashboard-session { padding: 21px 16px; background: #332348; border-color: #9b87f538; }
+.lively-home .dashboard-session h3 { font-size: 1.07rem; max-width: 150px; }
+.lively-home .session-symbol { font-size: 22px; right: 17px; }
+.lively-home .dashboard-session>.tiny { font-size: .62rem; }
+.lively-home .dashboard-bottom { gap: 12px; }
+.lively-home .dashboard-bottom>div:first-child { font-size: .6rem; }
+.lively-home .dashboard-bottom .tiny { font-size: .6rem; }
+.lively-home .mini-stat { padding-left: 12px; }
+.lively-home .mini-stat strong { font-size: 1.1rem; }
+.lively-home .hero-robot { width: 430px; max-width: none; top: 62px; left: -55px; right: auto; z-index: 2; filter: drop-shadow(0 16px 27px #9b87f52b); mask-image: radial-gradient(ellipse at 50% 50%, #000 54%, transparent 74%); animation: mascot-hover 7s ease-in-out infinite; }
+.lively-home .ownership-note { left: 0; bottom: -3px; border-color: #a58add49; background: #261b39eb; box-shadow: 0 9px 35px #0004, 0 0 20px #9b87f510; }
+.hero-game-float { position: absolute; right: 2px; bottom: 8px; z-index: 3; width: 244px; padding: 18px; border: 1px solid #c0a3ff57; border-radius: 18px; background: #21182fe8; backdrop-filter: blur(20px); box-shadow: 0 18px 45px #0005, 0 0 35px #9b87f512; transform: rotate(-5deg); animation: game-hover 8s ease-in-out infinite; }
+.hero-game-float>span { display: block; color: #c9b6ee; font-size: .66rem; }
+.hero-game-float h3 { font-size: .95rem; line-height: 1.4; margin-block: 10px 15px; }
+.hero-game-float .mock-game-options { margin-bottom: 0; }
+.hero-game-float .mock-game-options>div { background: #9b87f524; border-color: #b69af569; }
+.hero-game-float .mock-game-options>div+div { background: #f4ff4512; border-color: #f4ff4549; }
+.hero-game-float:hover { border-color: #c6b0ff99; }
+.hero-spark { position: absolute; z-index: 4; pointer-events: none; color: #f4ff45; font-size: 30px; text-shadow: 0 0 20px #f4ff4550; animation: spark-hover 5s ease-in-out infinite; }
+.hero-spark-one { top: 12px; left: 45px; }
+.hero-spark-two { top: 193px; right: -14px; font-size: 21px; color: #b59aff; animation-delay: -2s; }
+.hero-spark-three { bottom: 97px; left: 2px; font-size: 17px; color: #b59aff; animation-delay: -3s; }
+.lively-home .project-facts { border-color: #b69af51c; }
+.lively-home .project-facts strong { color: #ded3f4; }
+.lively-home .bento-card { background: linear-gradient(145deg, #9b87f50c, transparent 60%), #171222; border-color: #ab92e82e; box-shadow: inset 0 1px 0 #ffffff06; transition: transform .25s, border-color .25s, box-shadow .25s; }
+.lively-home .bento-game { background: radial-gradient(ellipse at 80% 80%, #9b87f515, transparent 65%), #1a1428; }
+.lively-home .bento-app { background: radial-gradient(ellipse at 20% 75%, #a879d613, transparent 70%), #171222; }
+.lively-home .product-price { color: #d7c5ff; }
+.lively-home .phone-ui { background: linear-gradient(150deg, #2b203f, #191425); border-color: #bfa4f34d; box-shadow: 0 24px 50px #0005, 0 0 35px #9b87f50d; }
+.lively-home .mock-icon { filter: drop-shadow(0 3px 8px #9b87f533); }
+.lively-home .progress-track>span { background: linear-gradient(90deg, #9b87f5, #c0acf2 72%, #f4ff45); }
+.lively-home .mock-option.is-selected { background: #9b87f51a; border-color: #b39af586; }
+.lively-home .game-preview { background: linear-gradient(140deg, #2b1f3b, #1d172b); border-color: #b79be744; }
+.lively-home .audio-cover { background: linear-gradient(135deg, #7755aa, #3a2854); box-shadow: inset 0 1px 0 #ffffff17, 0 8px 18px #0002; }
+.lively-home .inline-preview { background: linear-gradient(150deg, #9b87f50a, transparent 65%), #191325; border-color: #ae8ae240; box-shadow: 0 0 60px #9b87f509; }
+.lively-home .preview-answer.selected { border-color: #b79af5b3; background: #9b87f51b; }
+.lively-home .result-peek { border-color: #b39ae646; background: #2b203e; }
+.lively-home .founder-avatar { background: linear-gradient(135deg, #8b6dc54a, #3a2751); border: 1px solid #bb9af33a; }
+.lively-home .booking-section { border-color: #b69af526; }
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  .lively-home .bento-card:hover { transform: translateY(-5px); border-color: #b89af56b; box-shadow: 0 16px 45px #0003, 0 0 35px #9b87f50a; }
+  .lively-home .quiz-stage .phone-ui { transform: rotate(-3deg); transition: transform .4s; }
+  .lively-home .quiz-stage:hover .phone-ui { transform: rotate(0deg) translateY(-5px); }
+  .lively-home .mock-play:hover { background: #f4ff45; box-shadow: 0 0 20px #f4ff4526; }
+}
+@keyframes mascot-hover { 0%,100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-15px) rotate(-1deg); } }
+@keyframes game-hover { 0%,100% { transform: translateY(0) rotate(-5deg); } 50% { transform: translateY(-8px) rotate(-3deg); } }
+@keyframes spark-hover { 0%,100% { transform: translateY(0); opacity: .8; } 50% { transform: translateY(-8px); opacity: 1; } }
+@media(max-width:1050px) {
+  .lively-home .hero { gap: 28px; padding-block: 65px; }
+  .lively-home .hero-product { min-height: 490px; }
+  .lively-home .hero-robot { width: 370px; left: -48px; top: 75px; }
+  .lively-home .product-window { width: 266px; right: 0; }
+  .hero-game-float { width: 220px; right: -5px; }
+  .lively-home .ownership-note { font-size: .6rem; padding: 9px 11px; left: -20px; bottom: -23px; }
+  .hero-spark-one { left: 16px; }
+}
+@media(max-width:760px) {
+  .lively-home::before { inset-block-start: 74px; height: 1000px; background-size: 48px 48px; }
+  .lively-home .hero { grid-template-columns: 1fr; gap: 31px; padding-block: 44px 49px; }
+  .lively-home .hero-actions { gap: 13px; }
+  .lively-home .hero-actions .quiet-link { font-size: .77rem; padding: 12px 15px; }
+  .lively-home .hero-product { min-height: 450px; width: min(460px,100%); margin-top: 7px; }
+  .lively-home .hero-robot { width: min(390px,105%); left: -30px; top: 46px; }
+  .lively-home .product-window { width: 255px; top: 4px; right: 10px; transform: rotate(7deg); }
+  .hero-game-float { width: 222px; right: 3px; bottom: 27px; padding: 16px; }
+  .lively-home .ownership-note { bottom: -18px; left: 1px; font-size: .63rem; }
+  .hero-spark-one { top: 5px; left: 19px; font-size: 24px; }
+  .hero-spark-two { right: 0; top: 185px; }
+  .hero-spark-three { bottom: 95px; left: 0; }
+}
+@media(max-width:380px) {
+  .lively-home .hero-product { min-height: 420px; }
+  .lively-home .hero-robot { width: 335px; left: -30px; top: 45px; }
+  .lively-home .product-window { width: 225px; right: 9px; }
+  .hero-game-float { width: 205px; right: 0; bottom: 24px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .lively-home .hero-robot, .hero-game-float, .hero-spark { animation: none; }
+  .lively-home .btn-primary:hover, .lively-home .bento-card:hover { transform: none; }
+}
