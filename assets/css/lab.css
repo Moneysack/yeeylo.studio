@@ -11,3 +11,19 @@
 .lab-mail-copy input{flex-shrink:0;width:17px;height:17px;accent-color:#b59af5;margin-top:2px}
 .lab-no-js .lab-workbench{display:none}
 @media(max-width:480px){.lab-industry-grid{max-height:390px}}
+/* The same lab also runs as a section on the homepage. */
+.lab-embedded{position:relative;background:radial-gradient(ellipse at 5% 25%,#9b87f50e,transparent 55%),#14112280;border-block:1px solid #b59af523;scroll-margin-top:95px}
+.lab-embedded .lab-main{padding-block:65px 75px}
+.lab-embedded .lab-intro h2{font-size:clamp(2rem,3.8vw,3.3rem);margin-block:17px 20px;letter-spacing:-.05em;line-height:1.15}
+.lab-embedded .lab-intro h2>span{color:var(--lab-yellow)}
+.lab-embedded .lab-results-heading #results-title{font-size:clamp(2.1rem,3.6vw,3.4rem);margin:17px 0;color:#f5edff}
+.lab-embedded .lab-wizard,.lab-embedded #lab-results{scroll-margin-top:105px}
+.lab-embedded.has-results{padding-bottom:0}
+.lively-home .hero-actions .hero-lab-cta{flex:1 0 100%;display:flex;align-items:center;justify-content:flex-start;gap:15px;max-width:470px;padding:18px 22px;border-radius:20px;min-height:84px;font-family:inherit;text-align:left;background:#f4ff45}
+.hero-lab-icon{display:grid;place-items:center;flex-shrink:0;width:42px;height:42px;border-radius:13px;background:#221a2810;font-size:26px}
+.hero-lab-cta strong{display:block;font-size:1.05rem;font-weight:700;line-height:1.4}
+.hero-lab-cta small{display:block;font-size:.68rem;line-height:1.6;font-weight:400;opacity:.76;margin-top:3px}
+.hero-lab-arrow{font-size:25px;margin-left:auto}
+.lively-home .hero-actions .btn-secondary{border-radius:999px;background:#9b87f50b;border-color:#b6a2e736}
+@media(max-width:760px){.lab-embedded{scroll-margin-top:80px}.lab-embedded .lab-main{padding-block:42px 50px}.lab-embedded .lab-intro h2{font-size:2rem}.lively-home .hero-actions .hero-lab-cta{width:100%;max-width:100%;min-height:78px;padding:15px 17px;gap:11px}.hero-lab-cta strong{font-size:.94rem}.hero-lab-cta small{font-size:.63rem}.lab-embedded .lab-wizard,.lab-embedded #lab-results{scroll-margin-top:90px}}
+@media(max-width:380px){.lively-home .hero-actions .hero-lab-cta{flex-basis:auto}.hero-lab-cta strong{font-size:.85rem}.hero-lab-icon{width:34px;height:38px;font-size:22px}.hero-lab-arrow{font-size:21px}}

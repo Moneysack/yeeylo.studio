@@ -43,7 +43,7 @@ Rechtsgrundlagen: [§ 5 DDG](https://www.gesetze-im-internet.de/ddg/__5.html), [
 
 ## Ideen-Labor
 
-`ideen-labor.html` ist über den ersten Navigationspunkt erreichbar. Sieben Schritte, 15 durchsuchbare Branchen, Content-Personalisierung, sieben Empfehlungen und höchstens drei Favoriten. Die Daten bleiben im Tab; es gibt keine Modell-Aufrufe, Analyse-Pixel oder persistente Antwortspeicherung.
+Das vollständige Ideen-Labor ist direkt nach dem Hero in `index.html#ideen-labor` eingebaut. Ein großer Hero-Button und der erste Menüpunkt springen dorthin. `ideen-labor.html` bleibt als eigenständige Seite erhalten. Beide verwenden dieselbe Datenbibliothek, Engine und UI-Logik. Die Ergebnisleiste wird auf der Startseite nur eingeblendet, während der Laborbereich im Blickfeld liegt. Sieben Schritte, 15 durchsuchbare Branchen, Content-Personalisierung, sieben Empfehlungen und höchstens drei Favoriten. Die Daten bleiben im Tab; es gibt keine Modell-Aufrufe, Analyse-Pixel oder persistente Antwortspeicherung.
 
 - `assets/js/ideasData.js` enthält 375 vollständig ausgeschriebene Konzepte, exakt 25 je Branche. Jedes hat Format, Titel, erste Interaktion und Coaching-Nutzen. Die Konzepte sind redaktionelle Vorschläge, keine nachgewiesenen Conversion-Ergebnisse oder Marktrankings.
 - `assets/js/ideasEngine.js` gewichtet ausdrückliche Formatwahl (80), Ziel (24), Content-Passung (18), Einsatzort (9), Content-Nutzung (20) und Themenüberschneidung (bis 18). Bei automatischer Mischung werden bereits gewählte Formate mit 14 Punkten je Wiederholung zurückgestellt. Es werden genau sieben unterschiedliche Ideen ausgegeben.

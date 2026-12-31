@@ -254,7 +254,7 @@
 }
 @media(max-width:380px) {
   .lively-site .hero-product { min-height: 420px; }
-  .lively-site .hero-robot { width: 335px; left: -30px; top: 45px; }
+  .lively-site .hero-robot { width: min(335px,calc(100% + 20px)); left: -30px; top: 45px; }
   .lively-site .product-window { width: 225px; right: 9px; }
   .hero-game-float { width: 205px; right: 0; bottom: 24px; }
 }

@@ -1,5 +1,7 @@
 (() => {
-  document.body.classList.remove('lab-no-js');
+  const labRoot=document.querySelector('#ideen-labor')||document.body;
+  const embedded=labRoot.classList.contains('lab-embedded');
+  labRoot.classList.remove('lab-no-js');
   const engine=window.YEEYLO_LAB,library=window.YEEYLO_IDEAS;
   const $=selector=>document.querySelector(selector);
   const state={step:0,answers:{industry:'',content:'',topic:'',mode:'',goal:'',format:'',channel:'',price:'',brand:''},ideas:[],favorites:[]};
@@ -99,7 +101,7 @@
     window.setTimeout(()=>{$('#lab-analysis').hidden=true;renderResults();},1500);
   }
   function renderResults(){
-    $('#lab-results').hidden=false;$('#lab-sticky').hidden=false;document.body.classList.add('has-results');
+    $('#lab-results').hidden=false;labRoot.classList.add('has-results');updateSticky();
     const brand=engine.clean(state.answers.brand),branch=library.industries.find(item=>item.id===state.answers.industry);
     $('#results-title').textContent=brand?`Sieben Ideen für ${brand}.`:'Sieben Ideen für dein Coaching.';
     $('#results-summary').textContent=`${branch.label} · ${engine.label('goal',state.answers.goal)} · ${engine.label('channel',state.answers.channel)}`;
@@ -136,7 +138,7 @@
     updateFavorites();
   });
   $('#lab-edit').addEventListener('click',()=>{
-    $('#lab-results').hidden=true;$('#lab-sticky').hidden=true;$('#lab-workbench').hidden=false;$('#lab-intro').hidden=false;document.body.classList.remove('has-results');state.step=0;renderStep(true);$('.lab-wizard').scrollIntoView?.({block:'start',behavior:'smooth'});
+    $('#lab-results').hidden=true;$('#lab-sticky').hidden=true;$('#lab-workbench').hidden=false;$('#lab-intro').hidden=false;labRoot.classList.remove('has-results');state.step=0;renderStep(true);$('.lab-wizard').scrollIntoView?.({block:'start',behavior:'smooth'});
   });
   const dialog=$('#lab-mail-dialog');
   document.querySelectorAll('.lab-mail-open').forEach(button=>button.addEventListener('click',()=>{if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');}));
@@ -153,5 +155,14 @@
     const content=engine.exportText(state.answers,state.ideas,state.favorites),blob=new Blob(['\ufeff'+content],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),link=create('a');link.href=url;link.download='yeeylo-ideen-konzept.txt';document.body.append(link);link.click();link.remove();window.setTimeout(()=>URL.revokeObjectURL(url),1000);
     $('#mail-feedback').textContent='Deine vollständige Konzept-Übersicht wurde als Textdatei zum Download bereitgestellt.';
   });
+  function updateSticky(){
+    const bounds=labRoot.getBoundingClientRect();
+    $('#lab-sticky').hidden=$('#lab-results').hidden||(embedded&&(bounds.bottom<=100||bounds.top>=window.innerHeight));
+  }
+  if(embedded){
+    if('IntersectionObserver' in window)new IntersectionObserver(updateSticky,{threshold:0}).observe(labRoot);
+    window.addEventListener('scroll',updateSticky,{passive:true});
+    window.addEventListener('resize',updateSticky);
+  }
   renderStep();
 })();
