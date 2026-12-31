@@ -23,7 +23,7 @@ Statische One-Page-Website mit drei unabhängigen, interaktiven Vanilla-JavaScri
 - Kontaktadresse auf allen Seiten: `jonas@yeeylo-studio.website`.
 - Datenschutz: tatsächlichen Hosting-Anbieter, Empfänger, Speicherfristen, Auftragsverarbeitung und eventuelle Drittlandverarbeitung vor Veröffentlichung ergänzen. Die Datenschutzhinweise beschreiben die Cal.com-Einbindung; konkrete Konto-Konfiguration, Empfänger und Auftragsverarbeitung prüfen. Spätere CRM-Anbindungen entsprechend dokumentieren. Kein eigenes Tracking.
 - Die Preisangaben entsprechen dem Briefing. Umsatzsteuer-Ausweisung und finalen Leistungsumfang anhand des tatsächlichen Angebots ergänzen.
-- Die 24–72h gelten ab abgestimmtem Briefing, vollständigen Inhalten und Anzahlung, nicht als uneingeschränkte Zusage für jede Individualentwicklung.
+- Die 24 Stunden gelten ab abgestimmtem Briefing, vollständigen Inhalten und Anzahlung, nicht als uneingeschränkte Zusage für jede Individualentwicklung.
 
 ## Deployment
 
@@ -33,7 +33,7 @@ Der ursprüngliche Ordner `index.html` wurde verlustfrei nach `_source-assets/` 
 
 ## Gestaltung und Referenzen
 
-Dunkle Grundfarbe #0D0A1A mit zurückhaltenden Lavendel-Flächen. Neongelb #F4FF45 kennzeichnet Termin-CTAs und kleine Statuspunkte. Die Leistungen stehen in einem asymmetrischen Bento-Grid mit HTML-UI-Vorschauen. Systemschrift Arial/Helvetica, kompakte Haarlinien und ein einzelner Buchungsbereich. Das Roboterbild wird als 13,7-KB-WebP mit dem unveränderten PNG als Fallback ausgeliefert. Die gemeinsamen Anpassungen für Startseite, Demos und Rechtstext-Seiten stehen in `assets/css/studio.css`.
+Dunkle Grundfarbe #0D0A1A mit zurückhaltenden Lavendel-Flächen. Neongelb #F4FF45 kennzeichnet CTAs, Preise und ausgewählte Überschriften. Alle sechs Seiten nutzen den gemeinsamen Grid-, Glow- und Glass-Stil aus `assets/css/lively.css`. Die Leistungen stehen in einem asymmetrischen Bento-Grid mit HTML-UI-Vorschauen. Systemschrift Arial/Helvetica, kompakte Haarlinien und ein einzelner Buchungsbereich. Das Roboterbild wird als 13,7-KB-WebP mit dem unveränderten PNG als Fallback ausgeliefert. Die gemeinsamen Anpassungen für Startseite, Demos und Rechtstext-Seiten stehen in `assets/css/studio.css`.
 
 Mobbin wurde aktiv für Preisvergleich und Quiz-Interaktionen verwendet:
 - [ClickUp Pricing](https://mobbin.com/sites/sections/b8b330d7-8dac-4d2c-ac3d-d5412910d809): vergleichbare Leistungsspalten.

@@ -39,7 +39,7 @@ Cal.ns.ideas('inline', {
 });
 Cal.ns.ideas('ui', {
   theme: 'dark',
-  cssVarsPerTheme: { dark: { 'cal-brand': '#C2B1DF', 'cal-brand-emphasis': '#D4C7E9', 'cal-brand-text': '#211A2C' } },
+  cssVarsPerTheme: { dark: { 'cal-brand': '#F4FF45', 'cal-brand-emphasis': '#F8FF80', 'cal-brand-text': '#17141E' } },
   hideEventTypeDetails: true,
   showTimezoneWhenEventDetailsHidden: true,
   layout: 'month_view'
